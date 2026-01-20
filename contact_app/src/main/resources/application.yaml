@@ -1,0 +1,25 @@
+storage:
+  paths:
+    images: ./img_data
+
+spring:
+  application:
+    name: contact_app
+  datasource:
+    url: jdbc:sqlite:./contacts.db
+    driver-class-name: org.sqlite.JDBC
+  sql:
+    init:
+      mode: always
+  jpa:
+    database-platform: org.hibernate.community.dialect.SQLiteDialect
+    hibernate:
+      ddl-auto: create
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  servlet:
+    multipart:
+      max-file-size: 2MB
+      max-request-size: 2MB
