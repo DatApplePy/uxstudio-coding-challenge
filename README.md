@@ -21,10 +21,12 @@ Make sure the following tools are installed on your machine:
 
 ## Project structure
 
+```
 uxstudio-coding-challenge/
 ├── contact-app-frontend/ # Frontend (React + Vite)
 ├── contact_app/ # Backend (Spring Boot)
-└── `run.sh` # Build & run script
+└── run.sh # Build & run script
+```
 
 ---
 
